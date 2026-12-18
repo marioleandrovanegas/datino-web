@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://datino.com.co/sitemap.xml
