@@ -8,6 +8,9 @@
 <meta property="og:description" content="Consultoría en estrategia, cadena de suministro y procesos para pymes, con datos, aplicativos a la medida e IA.">
 <meta name="claude:search" content="Sitio web de una sola página para Datino, consultora para pymes en estrategia, cadena de suministro, procesos, datos, aplicativos a la medida e IA. Muestra cuatro frentes de servicio, cómo trabaja, quién la lidera, preguntas frecuentes y un formulario de contacto. Estilo limpio en blanco, azul marino y verde.">
 <meta name="description" content="Datino lleva a las pymes del problema de negocio a la solución funcionando: estrategia, cadena de suministro, procesos, datos, aplicativos a la medida e IA. Manizales, Colombia.">
+<link rel="alternate" hreflang="es" href="https://datino.com.co/">
+<link rel="alternate" hreflang="en" href="https://datino.com.co/en/">
+<link rel="alternate" hreflang="x-default" href="https://datino.com.co/">
 <link rel="icon" type="image/png" href="simbolo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +46,9 @@ nav{margin-left:auto;display:flex;align-items:center;gap:26px}
 nav a{text-decoration:none;color:var(--slate);font-weight:500;font-size:15px}
 nav a:hover{color:var(--navy)}
 nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#fff}
-@media(max-width:860px){nav a:not(.btn){display:none}}
+@media(max-width:860px){nav a:not(.btn):not(.lang){display:none}}
+nav a.lang{font:700 13.5px "Plus Jakarta Sans",sans-serif;color:var(--navy);border:1px solid var(--line);border-radius:8px;padding:6px 10px;letter-spacing:.04em}
+nav a.lang:hover{border-color:var(--navy)}
 
 .hero{padding:0;border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:0;align-items:stretch}
@@ -176,6 +181,7 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
       <a href="#metodo">Cómo trabajamos</a>
       <a href="#quien">Quién lidera</a>
       <a href="#preguntas">Preguntas</a>
+      <a class="lang" href="en/" hreflang="en" lang="en" aria-label="Read this page in English">EN</a>
       <a class="btn p" href="#contacto">Hablemos</a>
     </nav>
   </div>
