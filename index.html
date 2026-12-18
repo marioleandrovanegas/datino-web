@@ -118,7 +118,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#fff}
 .who .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
 @media(max-width:820px){.who .wrap{grid-template-columns:minmax(0,1fr)}}
 .who h2,.who h3{color:#fff}
-.photo{aspect-ratio:4/5;max-width:360px;width:100%;border-radius:20px;background:#0a3f86;border:2px dashed #5d86c4;display:grid;place-items:center;text-align:center;color:#a9c2e6;font-size:14px;padding:20px}
+.photo{aspect-ratio:4/5;max-width:360px;width:100%;height:auto;border-radius:20px;object-fit:cover;display:block;box-shadow:0 24px 48px -24px #000a}
 .photo b{display:block;font:800 64px "Plus Jakarta Sans",sans-serif;color:#fff;margin-bottom:8px}
 .who .role{color:#5fe07a;font-weight:600;margin-bottom:14px}
 .todo{margin-top:16px;padding:12px 14px;border:1px dashed #5d86c4;border-radius:10px;color:#a9c2e6;font-size:14px}
@@ -300,7 +300,7 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
 
 <section class="who" id="quien">
   <div class="wrap">
-    <div class="photo" style="border-style:solid"><div><b>ML</b>Mario Leandro Vanegas</div></div>
+    <img class="photo" src="foto.jpg" alt="Mario Leandro Vanegas, fundador de Datino" width="576" height="720">
     <div>
       <h2>Quién lidera Datino</h2>
       <h3>Mario Leandro Vanegas</h3>
