@@ -86,7 +86,10 @@ nav a.lang:hover{border-color:var(--navy)}
 .card small{display:block;margin-top:10px;color:var(--slate);font-size:13px}
 
 .fl{list-style:none;margin:0 0 4px;padding:0;display:grid;gap:10px}
-.fl li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;padding:11px 12px;border-radius:10px;background:var(--ice);border:1px solid var(--line)}
+.fl li{display:block;border-radius:10px;background:var(--ice);border:1px solid var(--line)}
+.fl a{display:grid;grid-template-columns:34px minmax(0,1fr) 14px;gap:12px;align-items:start;padding:11px 12px;border-radius:10px;min-height:44px;color:inherit;text-decoration:none}
+.fl a::after{content:"\203A";align-self:center;color:var(--navy);font:700 22px Inter,sans-serif}
+.fl a:hover,.fl a:focus-visible{background:#fff;box-shadow:0 0 0 2px var(--navy) inset}
 .fl .n{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;font:800 15px "Plus Jakarta Sans",sans-serif}
 .fl b{display:block;color:var(--navy);font:700 14px "Plus Jakarta Sans",sans-serif}
 .fl span{font-size:14px;color:var(--ink);line-height:1.35}
@@ -216,10 +219,10 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
       <div class="card" aria-label="Los cuatro frentes de Datino con una pregunta típica de cada uno">
         <div class="q"><small>Todo empieza igual</small>¿Qué decisión quieres tomar mejor?</div>
         <ul class="fl">
-          <li><i class="n c1">1</i><div><b>Estrategia y decisiones</b><span>¿Qué clientes y productos me dejan margen de verdad?</span></div></li>
-          <li><i class="n c2">2</i><div><b>Cadena de suministro y procesos</b><span>¿Cuánto comprar y producir el próximo mes?</span></div></li>
-          <li><i class="n c3">3</i><div><b>Datos y aplicativos a la medida</b><span>¿Cómo dejo de depender de un Excel que se rompe?</span></div></li>
-          <li><i class="n c4">4</i><div><b>Formación en IA</b><span>¿Cómo logro que mi equipo use IA en su trabajo diario?</span></div></li>
+          <li><a href="#f-estrategia"><i class="n c1">1</i><div><b>Estrategia y decisiones</b><span>¿Qué clientes y productos me dejan margen de verdad?</span></div></a></li>
+          <li><a href="#f-cadena"><i class="n c2">2</i><div><b>Cadena de suministro y procesos</b><span>¿Cuánto comprar y producir el próximo mes?</span></div></a></li>
+          <li><a href="#f-datos"><i class="n c3">3</i><div><b>Datos y aplicativos a la medida</b><span>¿Cómo dejo de depender de un Excel que se rompe?</span></div></a></li>
+          <li><a href="#f-formacion"><i class="n c4">4</i><div><b>Formación en IA</b><span>¿Cómo logro que mi equipo use IA en su trabajo diario?</span></div></a></li>
         </ul>
         <div class="answer">Primero entendemos la decisión. Después vemos si la respuesta está en la estrategia, el proceso, los datos o una herramienta.</div>
       </div>
@@ -245,26 +248,26 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
     <h2>Qué hacemos</h2>
     <p class="lead">Trabajamos en cuatro frentes. Puedes empezar por uno y sumar los demás cuando tenga sentido para tu negocio.</p>
     <div class="fr">
-      <div class="f"><div class="hd"><i class="n c1">1</i><h3>Estrategia y decisiones</h3></div>
+      <div class="f" id="f-estrategia"><div class="hd"><i class="n c1">1</i><h3>Estrategia y decisiones</h3></div>
         <p class="say">«No sé qué me deja margen ni hacia dónde crecer».</p>
         <ul><li>Consultoría en estrategia y plan de crecimiento</li><li>Rentabilidad por producto, cliente y canal</li><li>Indicadores para medir si el plan avanza</li></ul>
         <div class="qs"><div>¿Qué clientes, productos o servicios generan valor y cuáles lo consumen?</div><div>¿Qué líneas conviene impulsar, ajustar de precio o dejar?</div></div>
         <span class="out">Entrega: diagnóstico, hoja de ruta e indicadores</span></div>
-      <div class="f"><div class="hd"><i class="n c2">2</i><h3>Cadena de suministro y procesos</h3></div>
+      <div class="f" id="f-cadena"><div class="hd"><i class="n c2">2</i><h3>Cadena de suministro y procesos</h3></div>
         <p class="say">«Compramos y producimos por intuición» o «el proceso se nos cae».</p>
         <ul><li>Planeación de ventas, demanda y operaciones (PVO)</li><li>Pronósticos, compras, inventario y MRP</li><li>Levantamiento y rediseño de procesos</li></ul>
         <div class="qs"><div>¿Cuánto producir y comprar el próximo mes según la demanda esperada?</div><div>¿Dónde se pierden tiempo y dinero entre el pedido y la entrega?</div></div>
         <span class="out">Entrega: proceso documentado, modelo de planeación y acompañamiento</span></div>
-      <div class="f"><div class="hd"><i class="n c3">3</i><h3>Datos y aplicativos a la medida</h3></div>
+      <div class="f" id="f-datos"><div class="hd"><i class="n c3">3</i><h3>Datos y aplicativos a la medida</h3></div>
         <p class="say">«Tenemos los datos regados» o «necesitamos una herramienta para esto».</p>
         <ul><li>Ingeniería de datos: POS, ERP, contabilidad y Excel en una sola base</li><li>Tableros e informes que llegan solos</li><li>Aplicativos a la medida y automatización con IA</li></ul>
         <div class="qs"><div>¿Cómo tener las cifras del mes sin armarlas a mano?</div><div>¿Qué herramienta resuelve este problema puntual sin comprar un software completo?</div></div>
         <span class="out">Entrega: base, tablero o aplicativo funcionando, con su manual</span></div>
-      <div class="f"><div class="hd"><i class="n c4">4</i><h3>Formación en IA</h3></div>
+      <div class="f" id="f-formacion"><div class="hd"><i class="n c4">4</i><h3>Formación en IA</h3></div>
         <p class="say">«Queremos que el equipo use IA de verdad».</p>
-        <ul><li>Talleres prácticos con Claude y otras herramientas</li><li>Sobre los procesos reales de cada área</li><li>Acompañamiento a los primeros proyectos del equipo</li></ul>
+        <ul><li>Programas a la medida de cada empresa, con Claude y otras herramientas</li><li>Desde usar bien la IA hasta automatizar y crear los primeros agentes</li><li>Acompañamiento a los proyectos propios del equipo</li></ul>
         <div class="qs"><div>¿Qué tareas repetitivas puede hacer la IA en cada área?</div><div>¿Cómo la usamos con criterio y con los datos seguros?</div></div>
-        <span class="out">Entrega: equipo que automatiza solo</span>
+        <span class="out">Meta: proyectos propios en uso</span>
         <a class="mas" href="formacion-ia-empresas/">Conoce la formación en IA para empresas</a></div>
     </div>
     <p class="note">Tenemos más experiencia en manufactura, alimentos, distribución y servicios, pero estas preguntas se repiten en casi cualquier pyme. Si tu sector es otro, partimos de tu negocio y de lo que ya tienes.</p>
