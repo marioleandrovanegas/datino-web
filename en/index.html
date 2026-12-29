@@ -86,7 +86,10 @@ nav a.lang:hover{border-color:var(--navy)}
 .card small{display:block;margin-top:10px;color:var(--slate);font-size:13px}
 
 .fl{list-style:none;margin:0 0 4px;padding:0;display:grid;gap:10px}
-.fl li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;padding:11px 12px;border-radius:10px;background:var(--ice);border:1px solid var(--line)}
+.fl li{display:block;border-radius:10px;background:var(--ice);border:1px solid var(--line)}
+.fl a{display:grid;grid-template-columns:34px minmax(0,1fr) 14px;gap:12px;align-items:start;padding:11px 12px;border-radius:10px;min-height:44px;color:inherit;text-decoration:none}
+.fl a::after{content:"\203A";align-self:center;color:var(--navy);font:700 22px Inter,sans-serif}
+.fl a:hover,.fl a:focus-visible{background:#fff;box-shadow:0 0 0 2px var(--navy) inset}
 .fl .n{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;font:800 15px "Plus Jakarta Sans",sans-serif}
 .fl b{display:block;color:var(--navy);font:700 14px "Plus Jakarta Sans",sans-serif}
 .fl span{font-size:14px;color:var(--ink);line-height:1.35}
@@ -215,10 +218,10 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
       <div class="card" aria-label="Datino’s four practice areas, with a typical question for each">
         <div class="q"><small>It always starts the same way</small>Which decision do you want to make better?</div>
         <ul class="fl">
-          <li><i class="n c1">1</i><div><b>Strategy and decisions</b><span>Which customers and products really make me money?</span></div></li>
-          <li><i class="n c2">2</i><div><b>Supply chain and processes</b><span>How much should we buy and produce next month?</span></div></li>
-          <li><i class="n c3">3</i><div><b>Data and custom applications</b><span>How do I stop relying on a spreadsheet that keeps breaking?</span></div></li>
-          <li><i class="n c4">4</i><div><b>AI training</b><span>How do I get my team to use AI in their daily work?</span></div></li>
+          <li><a href="#f-strategy"><i class="n c1">1</i><div><b>Strategy and decisions</b><span>Which customers and products really make me money?</span></div></a></li>
+          <li><a href="#f-supply"><i class="n c2">2</i><div><b>Supply chain and processes</b><span>How much should we buy and produce next month?</span></div></a></li>
+          <li><a href="#f-data"><i class="n c3">3</i><div><b>Data and custom applications</b><span>How do I stop relying on a spreadsheet that keeps breaking?</span></div></a></li>
+          <li><a href="#f-training"><i class="n c4">4</i><div><b>AI training</b><span>How do I get my team to use AI in their daily work?</span></div></a></li>
         </ul>
         <div class="answer">First we understand the decision. Then we see whether the answer lies in strategy, process, data or a tool.</div>
       </div>
@@ -244,26 +247,26 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
     <h2>What we do</h2>
     <p class="lead">We work in four practice areas. Start with one and add the others when it makes sense for your business.</p>
     <div class="fr">
-      <div class="f"><div class="hd"><i class="n c1">1</i><h3>Strategy and decisions</h3></div>
+      <div class="f" id="f-strategy"><div class="hd"><i class="n c1">1</i><h3>Strategy and decisions</h3></div>
         <p class="say">“I don’t know what makes me money or where to grow.”</p>
         <ul><li>Strategy consulting and growth planning</li><li>Profitability by product, customer and channel</li><li>KPIs to track whether the plan is working</li></ul>
         <div class="qs"><div>Which customers, products or services create value, and which consume it?</div><div>Which lines should we push, reprice or drop?</div></div>
         <span class="out">Deliverable: assessment, roadmap and KPIs</span></div>
-      <div class="f"><div class="hd"><i class="n c2">2</i><h3>Supply chain and processes</h3></div>
+      <div class="f" id="f-supply"><div class="hd"><i class="n c2">2</i><h3>Supply chain and processes</h3></div>
         <p class="say">“We buy and produce on gut feeling” or “our process keeps breaking down.”</p>
         <ul><li>Sales and operations planning (S&amp;OP)</li><li>Forecasting, purchasing, inventory and MRP</li><li>Process mapping and redesign</li></ul>
         <div class="qs"><div>How much should we produce and buy next month, given expected demand?</div><div>Where are we losing time and money between order and delivery?</div></div>
         <span class="out">Deliverable: documented process, planning model and hands-on support</span></div>
-      <div class="f"><div class="hd"><i class="n c3">3</i><h3>Data and custom applications</h3></div>
+      <div class="f" id="f-data"><div class="hd"><i class="n c3">3</i><h3>Data and custom applications</h3></div>
         <p class="say">“Our data is all over the place” or “we need a tool for this.”</p>
         <ul><li>Data engineering: POS, ERP, accounting and spreadsheets in one database</li><li>Dashboards and reports that arrive on their own</li><li>Custom applications and AI automation</li></ul>
         <div class="qs"><div>How do I get the monthly numbers without building them by hand?</div><div>What tool can solve this specific problem without buying a full software package?</div></div>
         <span class="out">Deliverable: a working database, dashboard or application, with its manual</span></div>
-      <div class="f"><div class="hd"><i class="n c4">4</i><h3>AI training</h3></div>
+      <div class="f" id="f-training"><div class="hd"><i class="n c4">4</i><h3>AI training</h3></div>
         <p class="say">“We want our team to really use AI.”</p>
-        <ul><li>Hands-on workshops with Claude and other tools</li><li>Built on each department’s real processes</li><li>Support for the team’s first projects</li></ul>
+        <ul><li>Programs tailored to each company, with Claude and other tools</li><li>From using AI well to automating and building your first agents</li><li>Support for your team’s own projects</li></ul>
         <div class="qs"><div>Which repetitive tasks can AI handle in each department?</div><div>How do we use it with good judgment and keep data safe?</div></div>
-        <span class="out">Deliverable: a team that automates on its own</span></div>
+        <span class="out">Goal: your own projects in use</span></div>
     </div>
     <p class="note">Our deepest experience is in manufacturing, food, distribution and services, but these questions come up in almost any company. If you’re in another industry, we start from your business and what you already have.</p>
   </div>
