@@ -54,10 +54,13 @@ header img{height:38px;width:auto;display:block}
 nav{margin-left:auto;display:flex;align-items:center;gap:26px}
 nav a{text-decoration:none;color:var(--slate);font-weight:500;font-size:15px}
 nav a:hover{color:var(--navy)}
-nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#fff}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px;color:#fff}
 @media(max-width:860px){nav a:not(.btn):not(.lang){display:none}}
 nav a.lang{font:700 13.5px "Plus Jakarta Sans",sans-serif;color:var(--navy);border:1px solid var(--line);border-radius:8px;padding:6px 10px;letter-spacing:.04em}
+nav a:not(.btn){display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
 nav a.lang:hover{border-color:var(--navy)}
+.hero{overflow-x:clip}
+header .wrap>a,footer .top a{display:inline-flex;align-items:center;min-height:44px}
 
 .hero{padding:0;border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:0;align-items:stretch}
@@ -93,7 +96,7 @@ nav a.lang:hover{border-color:var(--navy)}
 .fl .n{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;font:800 15px "Plus Jakarta Sans",sans-serif}
 .fl b{display:block;color:var(--navy);font:700 14px "Plus Jakarta Sans",sans-serif}
 .fl span{font-size:14px;color:var(--ink);line-height:1.35}
-.c1{background:var(--navy)}.c2{background:var(--green)}.c3{background:#2f6fd0}.c4{background:#0b8f6b}
+.c1{background:var(--navy)}.c2{background:var(--gtext)}.c3{background:#2f6fd0}.c4{background:#097a5b}
 .fr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
 @media(max-width:860px){.fr{grid-template-columns:minmax(0,1fr)}}
 .f{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,30px);display:flex;flex-direction:column}
@@ -105,6 +108,7 @@ nav a.lang:hover{border-color:var(--navy)}
 .f .qs{margin-top:auto;display:grid;gap:8px;padding-top:14px;border-top:1px solid var(--line)}
 .f .qs div{background:var(--ice);border-left:4px solid var(--green);border-radius:8px;padding:10px 14px;font-size:14.5px;font-weight:500}
 .f .out{display:block;margin-top:12px;font-size:14px;color:var(--gtext);font-weight:600}
+.f .mas{align-self:flex-start;margin-top:8px;padding:10px 0;color:var(--navy);font-weight:600;font-size:15px}
 .note{margin-top:26px;color:var(--slate);max-width:80ch}
 .modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
 @media(max-width:700px){.modes{grid-template-columns:minmax(0,1fr)}}
@@ -147,7 +151,7 @@ nav a.lang:hover{border-color:var(--navy)}
 details{border-bottom:1px solid var(--line);padding:4px 0}
 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font:700 17px "Plus Jakarta Sans",sans-serif;color:var(--navy);min-height:44px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--green);font-size:24px;line-height:1}
+summary::after{content:"+";color:var(--gtext);font-size:24px;line-height:1}
 details[open] summary::after{content:"–"}
 details p{color:var(--slate);margin:0 0 16px}
 
@@ -182,6 +186,7 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
 .wa{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -8px #0008}
 .wa svg{width:30px;height:30px}
 </style>
+<script defer src="/analitica.js"></script>
 </head>
 <body>
 
@@ -261,12 +266,14 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
         <p class="say">“Our data is all over the place” or “we need a tool for this.”</p>
         <ul><li>Data engineering: POS, ERP, accounting and spreadsheets in one database</li><li>Dashboards and reports that arrive on their own</li><li>Custom applications and AI automation</li></ul>
         <div class="qs"><div>How do I get the monthly numbers without building them by hand?</div><div>What tool can solve this specific problem without buying a full software package?</div></div>
-        <span class="out">Deliverable: a working database, dashboard or application, with its manual</span></div>
+        <span class="out">Deliverable: a working database, dashboard or application, with its manual</span>
+        <a class="mas" href="data-consulting-manizales/">See data consulting and custom applications</a></div>
       <div class="f" id="f-training"><div class="hd"><i class="n c4">4</i><h3>AI training</h3></div>
         <p class="say">“We want our team to really use AI.”</p>
         <ul><li>Programs tailored to each company, with Claude and other tools</li><li>From using AI well to automating and building your first agents</li><li>Support for your team’s own projects</li></ul>
         <div class="qs"><div>Which repetitive tasks can AI handle in each department?</div><div>How do we use it with good judgment and keep data safe?</div></div>
-        <span class="out">Goal: your own projects in use</span></div>
+        <span class="out">Goal: your own projects in use</span>
+        <a class="mas" href="ai-training-for-companies/">See AI training for companies</a></div>
     </div>
     <p class="note">Our deepest experience is in manufacturing, food, distribution and services, but these questions come up in almost any company. If you’re in another industry, we start from your business and what you already have.</p>
   </div>
@@ -364,9 +371,9 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
       <span>Strategy, processes, data and AI for growing companies · Manizales, Colombia</span>
       <a href="mailto:mario@datino.com.co">mario@datino.com.co</a>
     </div>
-    <details>
+    <details id="policy">
       <summary>Personal data protection policy</summary>
-      <p>Datino collects the name, company, email and message you send through this form only to answer your request and follow up commercially, and keeps them in its contact list, in Google Workspace. If you book a call, the booking is made in Google Calendar: there we also collect your phone number, if you enter it, and we keep your data in Datino's contact list. We do not sell or share them with third parties. You may access, update, correct or ask us to delete your data by writing to mario@datino.com.co, under Colombian Law 1581 of 2012.</p>
+      <p>Datino collects the name, company, email and message you send through this form only to answer your request and follow up commercially, and keeps them in its contact list, in Google Workspace. If you book a call, the booking is made in Google Calendar: there we also collect your phone number, if you enter it, and we keep your data in Datino's contact list. We do not sell or share them with third parties. You may access, update, correct or ask us to delete your data by writing to mario@datino.com.co, under Colombian Law 1581 of 2012. We may also measure visits to this site with Cloudflare Web Analytics, a service that does not use cookies.</p>
     </details>
     <p style="margin:14px 0 0">© 2026 Datino · Less noise. Better decisions.</p>
   </div>
