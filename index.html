@@ -54,10 +54,13 @@ header img{height:38px;width:auto;display:block}
 nav{margin-left:auto;display:flex;align-items:center;gap:26px}
 nav a{text-decoration:none;color:var(--slate);font-weight:500;font-size:15px}
 nav a:hover{color:var(--navy)}
-nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#fff}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px;color:#fff}
 @media(max-width:860px){nav a:not(.btn):not(.lang){display:none}}
 nav a.lang{font:700 13.5px "Plus Jakarta Sans",sans-serif;color:var(--navy);border:1px solid var(--line);border-radius:8px;padding:6px 10px;letter-spacing:.04em}
+nav a:not(.btn){display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
 nav a.lang:hover{border-color:var(--navy)}
+.hero{overflow-x:clip}
+header .wrap>a,footer .top a{display:inline-flex;align-items:center;min-height:44px}
 
 .hero{padding:0;border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:0;align-items:stretch}
@@ -93,7 +96,7 @@ nav a.lang:hover{border-color:var(--navy)}
 .fl .n{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;font:800 15px "Plus Jakarta Sans",sans-serif}
 .fl b{display:block;color:var(--navy);font:700 14px "Plus Jakarta Sans",sans-serif}
 .fl span{font-size:14px;color:var(--ink);line-height:1.35}
-.c1{background:var(--navy)}.c2{background:var(--green)}.c3{background:#2f6fd0}.c4{background:#0b8f6b}
+.c1{background:var(--navy)}.c2{background:var(--gtext)}.c3{background:#2f6fd0}.c4{background:#097a5b}
 .fr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
 @media(max-width:860px){.fr{grid-template-columns:minmax(0,1fr)}}
 .f{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,30px);display:flex;flex-direction:column}
@@ -148,7 +151,7 @@ nav a.lang:hover{border-color:var(--navy)}
 details{border-bottom:1px solid var(--line);padding:4px 0}
 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font:700 17px "Plus Jakarta Sans",sans-serif;color:var(--navy);min-height:44px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--green);font-size:24px;line-height:1}
+summary::after{content:"+";color:var(--gtext);font-size:24px;line-height:1}
 details[open] summary::after{content:"–"}
 details p{color:var(--slate);margin:0 0 16px}
 
@@ -183,6 +186,7 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
 .wa{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -8px #0008}
 .wa svg{width:30px;height:30px}
 </style>
+<script defer src="/analitica.js"></script>
 </head>
 <body>
 
@@ -262,7 +266,8 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
         <p class="say">«Tenemos los datos regados» o «necesitamos una herramienta para esto».</p>
         <ul><li>Ingeniería de datos: POS, ERP, contabilidad y Excel en una sola base</li><li>Tableros e informes que llegan solos</li><li>Aplicativos a la medida y automatización con IA</li></ul>
         <div class="qs"><div>¿Cómo tener las cifras del mes sin armarlas a mano?</div><div>¿Qué herramienta resuelve este problema puntual sin comprar un software completo?</div></div>
-        <span class="out">Entrega: base, tablero o aplicativo funcionando, con su manual</span></div>
+        <span class="out">Entrega: base, tablero o aplicativo funcionando, con su manual</span>
+        <a class="mas" href="consultoria-datos-manizales/">Conoce la consultoría de datos y aplicativos</a></div>
       <div class="f" id="f-formacion"><div class="hd"><i class="n c4">4</i><h3>Formación en IA</h3></div>
         <p class="say">«Queremos que el equipo use IA de verdad».</p>
         <ul><li>Programas a la medida de cada empresa, con Claude y otras herramientas</li><li>Desde usar bien la IA hasta automatizar y crear los primeros agentes</li><li>Acompañamiento a los proyectos propios del equipo</li></ul>
@@ -366,9 +371,9 @@ footer details p{color:#9fb6d6;font-size:13.5px;max-width:80ch}
       <span>Estrategia, procesos, datos e IA para pymes · Manizales, Colombia</span>
       <a href="mailto:mario@datino.com.co">mario@datino.com.co</a>
     </div>
-    <details>
+    <details id="politica">
       <summary>Política de tratamiento de datos personales</summary>
-      <p>Datino recoge el nombre, la empresa, el correo y el mensaje que envías en este formulario solo para responder tu solicitud y dar seguimiento comercial, y los guarda en su lista de contactos, en Google Workspace. Si agendas una cita, la reserva se hace en Google Calendar: allí recogemos también tu teléfono, si lo escribes, y guardamos tus datos en la lista de contactos de Datino. No los vendemos ni los compartimos con terceros. Puedes conocer, actualizar, rectificar o pedir que borremos tus datos escribiendo a mario@datino.com.co, según la Ley 1581 de 2012.</p>
+      <p>Datino recoge el nombre, la empresa, el correo y el mensaje que envías en este formulario solo para responder tu solicitud y dar seguimiento comercial, y los guarda en su lista de contactos, en Google Workspace. Si agendas una cita, la reserva se hace en Google Calendar: allí recogemos también tu teléfono, si lo escribes, y guardamos tus datos en la lista de contactos de Datino. No los vendemos ni los compartimos con terceros. Puedes conocer, actualizar, rectificar o pedir que borremos tus datos escribiendo a mario@datino.com.co, según la Ley 1581 de 2012. También podemos medir las visitas a este sitio con Cloudflare Web Analytics, un servicio que no usa cookies.</p>
     </details>
     <p style="margin:14px 0 0">© 2026 Datino · Menos ruido. Mejores decisiones.</p>
   </div>
